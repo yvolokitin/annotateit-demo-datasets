@@ -1,0 +1,59 @@
+{
+    "multiscales": [
+        {
+            "axes": [
+                {
+                    "name": "y",
+                    "type": "space",
+                    "unit": "micrometer"
+                },
+                {
+                    "name": "x",
+                    "type": "space",
+                    "unit": "micrometer"
+                }
+            ],
+            "datasets": [
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                0.5,
+                                0.5
+                            ],
+                            "type": "scale"
+                        },
+                        {
+                            "translation": [
+                                3,
+                                7
+                            ],
+                            "type": "translation"
+                        }
+                    ],
+                    "path": "hi"
+                },
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1,
+                                1
+                            ],
+                            "type": "scale"
+                        },
+                        {
+                            "translation": [
+                                4,
+                                9
+                            ],
+                            "type": "translation"
+                        }
+                    ],
+                    "path": "lo"
+                }
+            ],
+            "version": "0.4"
+        }
+    ]
+}

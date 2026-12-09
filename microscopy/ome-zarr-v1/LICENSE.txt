@@ -1,0 +1,19 @@
+Microscopy pixels: IDR study idr0054, image 5025553; IDR study idr0062, image 6001240.
+Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Sources:
+https://uk1s3.embassy.ebi.ac.uk/idr/zarr/v0.4/idr0054A/5025553.zarr
+https://uk1s3.embassy.ebi.ac.uk/idr/zarr/v0.4/idr0062A/6001240.zarr
+License catalog checked 2026-10-19:
+https://github.com/ome/ome-zarr-catalog/blob/main/public/zarr_samples.csv
+
+Changes: selected planes; cropped IDR0054 to 2048 x 2048; rewrote derived datasets
+as single-level YX Zarr with local pixel coordinates and no physical calibration;
+original pixel values retained. Preview PNG of uint16 data windowed to 0..1500.
+Original partial-cache files are unchanged. No expert annotations are included.
+
+Synthetic fixture is generated engineering data, not IDR experimental observations.
+No rights in third-party software, libraries, model weights or AnnotateIt application
+are granted by this dataset notice.

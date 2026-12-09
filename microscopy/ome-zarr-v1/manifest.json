@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "id": "idr0054-c0-t0-z0-2048",
+      "shapeYX": [
+        2048,
+        2048
+      ],
+      "dtype": "uint8",
+      "rawPixelSha256": "1882805449aba09aa2b0722447108011dba5f895502c287d9563ba24f9e28531",
+      "completeWithinDeclaredShape": true,
+      "expertAnnotations": false
+    },
+    {
+      "id": "idr0062-c0-z100",
+      "shapeYX": [
+        275,
+        271
+      ],
+      "dtype": "uint16",
+      "rawPixelSha256": "2e76d2af3fffe2b68c5e653da7d3a53dcd6ef2c3b93620821f56a93de199c0c6",
+      "completeWithinDeclaredShape": true,
+      "expertAnnotations": false
+    }
+  ],
+  "sourceCatalog": "https://github.com/ome/ome-zarr-catalog/blob/main/public/zarr_samples.csv",
+  "cacheWarning": "test-cache real sources are partial acquisitions: never treat absent chunks as background. synthetic.zarr is intentionally sparse with 32 GiB logical planes."
+}

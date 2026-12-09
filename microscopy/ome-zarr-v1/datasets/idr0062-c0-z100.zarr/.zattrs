@@ -1,0 +1,37 @@
+{
+    "multiscales": [
+        {
+            "axes": [
+                {
+                    "name": "y",
+                    "type": "space"
+                },
+                {
+                    "name": "x",
+                    "type": "space"
+                }
+            ],
+            "datasets": [
+                {
+                    "coordinateTransformations": [
+                        {
+                            "scale": [
+                                1,
+                                1
+                            ],
+                            "type": "scale"
+                        }
+                    ],
+                    "path": "0"
+                }
+            ],
+            "name": "idr0062-c0-z100",
+            "version": "0.4"
+        }
+    ],
+    "provenance": {
+        "changes": "Selected one plane, cropped XY for IDR0054, retained pixel values, rewrote as YX single level. Coordinates are local pixel indices; physical calibration intentionally omitted.",
+        "license": "CC BY 4.0",
+        "source": "https://uk1s3.embassy.ebi.ac.uk/idr/zarr/v0.4/idr0062A/6001240.zarr"
+    }
+}

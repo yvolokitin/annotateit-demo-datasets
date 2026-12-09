@@ -61,3 +61,15 @@ The material supports visual inspection of this run, not a reproducible accuracy
 Checksums are in SHA256SUMS.txt. Version 1.0.0, released 2026-09-30.
 
 See [comparison-manifest.json](comparison-manifest.json) for model-key definitions and the exact matching source-image filenames.
+
+## Additional local collection: microscopy / OME-Zarr
+
+[OME-Zarr sample pack](microscopy/ome-zarr-v1/README.md) contains two complete derived
+single-plane IDR samples (2048 × 2048 uint8 and 271 × 275 uint16), PNGs, and a pinned
+partial-source cache for the AnnotateIt research spikes. These are separate from the
+Coastal Scene release above; their IDR attribution and licensing are in the pack.
+No expert microscopy annotations or full original studies are included.
+
+On the development computer, double-click [microscopy/Open-Preview.cmd](microscopy/Open-Preview.cmd)
+to launch the separate experimental Windows microscopy viewer. It expects the
+`AnnotateIt_npm` checkout alongside this repository; it does not alter the Coastal Scene project.
