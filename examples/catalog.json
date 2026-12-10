@@ -1,0 +1,304 @@
+{
+  "samples": [
+    {
+      "id": "ginjinn2-seeds",
+      "title": "GinJinn2 Seeds",
+      "description": "Find Arabidopsis and Sedum seeds in microscope photographs, with and without sand.",
+      "taskType": "Detection",
+      "format": "COCO",
+      "imageCount": 36,
+      "sizeBytes": 101404860,
+      "sha256": "3835860a0d861c7ddeaa45d3b668615d3440c454a82953ec4cac9a89961bb4fd",
+      "sourceName": "GinJinn2 Seeds",
+      "sourceUrl": "https://data.bgbm.org/dataset/gfbio/0035/",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "seeds~sand~Image--105.jpg",
+        "title": "seeds~sand~Image--105.jpg",
+        "author": "Ulrich Lautenschlager, Tankred Ott and Sergey Rosbakh",
+        "landingUrl": "https://data.bgbm.org/dataset/gfbio/0035/",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": false,
+      "annotationCount": 1138,
+      "previewSha256": "13c67a0208320bf4c7998ec32b3d4ce41bc0b2583a4ee24f22b7e2faed819b45"
+    },
+    {
+      "id": "greenhouse-insects",
+      "title": "Greenhouse Insects",
+      "description": "Find whiteflies and two plant bug genera on yellow greenhouse traps.",
+      "taskType": "Detection",
+      "format": "COCO",
+      "imageCount": 33,
+      "sizeBytes": 103034384,
+      "sha256": "398dbd48cc08e8058e9e714b850ff6ec34146f4eaaaad64815e6f0dcad979818",
+      "sourceName": "GinJinn2 Yellow Sticky Traps",
+      "sourceUrl": "https://data.bgbm.org/dataset/gfbio/0036/",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "1174.jpg",
+        "title": "1174.jpg",
+        "author": "Nieuwenhuizen et al. (images), Lautenschlager and Ott (annotations)",
+        "landingUrl": "https://data.bgbm.org/dataset/gfbio/0036/",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": false,
+      "annotationCount": 1693,
+      "previewSha256": "0ee1b27c12df0d688257d1ec979bde3b8e5e9c5baa5fedc922ccdf7fb10e015c"
+    },
+    {
+      "id": "nuclei-instances",
+      "title": "Nuclei under the Microscope",
+      "description": "Trace individual nuclei in fluorescence and brightfield images using outlines derived from expert masks.",
+      "taskType": "Instance segmentation",
+      "format": "COCO",
+      "imageCount": 288,
+      "sizeBytes": 103354369,
+      "sha256": "5599a024f501517f0cfc33db95f4b9e6030c43a7e4b298a83ab0180df0926cda",
+      "sourceName": "Broad Bioimage Benchmark Collection",
+      "sourceUrl": "https://bbbc.broadinstitute.org/BBBC039",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "nuclei-instances/7f34dfccd1bc2e2466ee3d6f74ff05821a0e5404e9cf2c9568da26b59f7afda5",
+        "title": "Microscope field 7f34dfccd1bc2e2466ee3d6f74ff05821a0e5404e9cf2c9568da26b59f7afda5",
+        "author": "Broad Bioimage Benchmark Collection and contributing laboratories",
+        "landingUrl": "https://bbbc.broadinstitute.org/BBBC038",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 25702,
+      "previewSha256": "4028cb2e1d2cd41d6c3a7b06397f6719adf3b7fad2de80f25467ec5cdad86cf3"
+    },
+    {
+      "id": "lake-instances",
+      "title": "Lakes of the World",
+      "description": "Follow individual lake outlines on shaded relief maps from Natural Earth.",
+      "taskType": "Instance segmentation",
+      "format": "COCO",
+      "imageCount": 112,
+      "sizeBytes": 102383311,
+      "sha256": "46834173f8ec703db3568c88dc28f7ed9de8e6c6a8b05c81eeef5a7e0bd2d95e",
+      "sourceName": "Natural Earth",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/",
+      "licenses": [
+        {
+          "name": "Public domain",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "earth-5200-2000.png",
+        "title": "Shaded relief, 50.0°N, 86.7°W",
+        "author": "Natural Earth contributors",
+        "landingUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/",
+        "licenseName": "Public domain",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 2227,
+      "previewSha256": "d79f9419207d0776a25e7c78abd096bb5177683ea74ce23873c172d8159a6751"
+    },
+    {
+      "id": "nuclear-foreground",
+      "title": "Nuclear Foreground",
+      "description": "Separate nuclear material from the background across microscope fields.",
+      "taskType": "Semantic segmentation",
+      "format": "Indexed PNG",
+      "imageCount": 286,
+      "sizeBytes": 101434931,
+      "sha256": "6b6e9ceff3150e5132b5c5bcb5fdd16bd865b2c7d805da960db74f1f828c2985",
+      "sourceName": "Broad Bioimage Benchmark Collection",
+      "sourceUrl": "https://bbbc.broadinstitute.org/BBBC039",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75.png",
+        "title": "Microscope field IXMtest_B19_s7_w1E43B84DB-39E2-4BFB-8CB4-554B32098C75",
+        "author": "Broad Bioimage Benchmark Collection and contributing laboratories",
+        "landingUrl": "https://bbbc.broadinstitute.org/BBBC039",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 283,
+      "previewSha256": "08b04dbd7141bfd379054416af6a6dc2d103951b2b607ed904a6912928b4b170"
+    },
+    {
+      "id": "land-and-sea",
+      "title": "Land and Sea",
+      "description": "Separate land and ocean along coastlines on shaded relief maps.",
+      "taskType": "Semantic segmentation",
+      "format": "Indexed PNG",
+      "imageCount": 140,
+      "sizeBytes": 101191819,
+      "sha256": "9df6069c37cfc0a74724244ef0b3d8ffbbc38d846e5cefa7994b0f6230ed3a2b",
+      "sourceName": "Natural Earth",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/",
+      "licenses": [
+        {
+          "name": "Public domain",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "land-and-sea/earth-18997-5797.png",
+        "title": "Shaded relief, 13.3°S, 143.3°E",
+        "author": "Natural Earth contributors",
+        "landingUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/",
+        "licenseName": "Public domain",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 362,
+      "previewSha256": "5904947b2e7f08e84711f39b0f8ce422f33cea04f8745dec2e930b41b6c0fd01"
+    },
+    {
+      "id": "museum-collection",
+      "title": "Museum Collection",
+      "description": "Classify works in The Met collection as paintings, prints or drawings.",
+      "taskType": "Classification",
+      "format": "Datumaro",
+      "imageCount": 52,
+      "sizeBytes": 102362545,
+      "sha256": "e2bb3258d678b7f9c634a5b707269f3c812ec2261412cd26fcfa07894657fc4f",
+      "sourceName": "The Met Open Access",
+      "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "11392",
+        "title": "Roses",
+        "author": "George Cochran Lambdin / The Metropolitan Museum of Art",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/11392",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 52,
+      "previewSha256": "fcd5142acf342835675b19e83ff56cc1989de48afebff8db4df8bf95f0b643c8"
+    },
+    {
+      "id": "museum-subjects",
+      "title": "Subjects in Art",
+      "description": "Identify several subjects in each artwork using The Met’s curatorial tags.",
+      "taskType": "Multi-label classification",
+      "format": "Datumaro",
+      "imageCount": 51,
+      "sizeBytes": 102628580,
+      "sha256": "390e63495fb89a03f7f22a37c5e8517397c24d8da8c8de7ae286317bf4b612d4",
+      "sourceName": "The Met Open Access",
+      "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "13006",
+        "title": "Still Life—Flowers and Fruit in White and Pink Bowl",
+        "author": "Unrecorded artist / The Metropolitan Museum of Art",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/13006",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 51,
+      "previewSha256": "96d480b084fcbc9819cccdcb625bc469c521918c5dc9222615190baad4783625"
+    },
+    {
+      "id": "printmaking-techniques",
+      "title": "Art Materials and Techniques",
+      "description": "Classify museum works by art form and then by material or printmaking technique.",
+      "taskType": "Hierarchical classification",
+      "format": "Datumaro",
+      "imageCount": 58,
+      "sizeBytes": 102845469,
+      "sha256": "0c80b5998e37a6c04a1a3753448eb15c7b6ec93de1e9bb2c061448d064591762",
+      "sourceName": "The Met Open Access",
+      "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "437472",
+        "title": "Arches in Ruins",
+        "author": "Hubert Robert / The Metropolitan Museum of Art",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/437472",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Center-cropped, resized and converted to WebP."
+      },
+      "derived": true,
+      "annotationCount": 58,
+      "previewSha256": "cdbef3c89bef294f6a37832d25d426e148ce9396da5c20c5a1a9bcff71ffb73e"
+    },
+    {
+      "id": "artwork-corners",
+      "title": "Four Corners of Art",
+      "description": "Locate four corners of museum artworks in scenes generated with perspective transforms.",
+      "taskType": "Keypoint detection",
+      "format": "COCO",
+      "imageCount": 84,
+      "sizeBytes": 101394600,
+      "sha256": "224e2f90ea657696452060fa7b4700b5aa648a7f7348790acb42018790871712",
+      "sourceName": "The Met Open Access",
+      "sourceUrl": "https://www.metmuseum.org/hubs/open-access",
+      "licenses": [
+        {
+          "name": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "previewAttribution": {
+        "sourceImageId": "437039",
+        "title": "Classical Landscape with Figures",
+        "author": "Henri Mauperché / The Metropolitan Museum of Art",
+        "landingUrl": "https://www.metmuseum.org/art/collection/search/437039",
+        "licenseName": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "changes": "Projected onto a synthetic background and fitted inside the WebP preview."
+      },
+      "derived": true,
+      "annotationCount": 336,
+      "previewSha256": "02f3969c7542d6b4e80d563deaf43f21a1d31c544762af87059258de7ddf3924"
+    }
+  ]
+}

@@ -1,4 +1,8 @@
-# Coastal Scene: 100 images for annotation practice
+# AnnotateIt demo datasets
+
+[Download the labeled Examples datasets](examples/README.md) for detection, segmentation, classification and keypoint projects. Each ZIP lists its source and license.
+
+## Coastal Scene: 100 images for annotation practice
 
 100 image entries from one coastal recording, each 1820 x 1136 pixels.
 There are 92 unique image files by SHA-256: eight entries repeat a frame exactly.
