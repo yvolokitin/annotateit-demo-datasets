@@ -1,0 +1,191 @@
+{
+  "full": [
+    {
+      "id": "coastal-scene-starter",
+      "file": "coastal-scene-v1/coastal-scene-starter-v1.zip",
+      "size": 203442471,
+      "sha256": "64629d4ed60ea4f72d5cf01f3490c1fbc0c6c1f7269452de1eef313471f1da68",
+      "files": [
+        "full/coastal-scene-v1/coastal-scene-starter-v1.zip.part01",
+        "full/coastal-scene-v1/coastal-scene-starter-v1.zip.part02",
+        "full/coastal-scene-v1/coastal-scene-starter-v1.zip.part03",
+        "full/coastal-scene-v1/coastal-scene-starter-v1.zip.part04",
+        "full/coastal-scene-v1/coastal-scene-starter-v1.zip.part05"
+      ]
+    },
+    {
+      "id": "parking-lot-detection",
+      "file": "Annotateit_ParkingLot_Car_Detection.zip",
+      "size": 246490553,
+      "sha256": "118380d67588ef83d704442cbf04586dc6ba08a3c1a5c0d34d2fd845012bd2e4",
+      "files": [
+        "full/Annotateit_ParkingLot_Car_Detection.zip.part01",
+        "full/Annotateit_ParkingLot_Car_Detection.zip.part02",
+        "full/Annotateit_ParkingLot_Car_Detection.zip.part03",
+        "full/Annotateit_ParkingLot_Car_Detection.zip.part04",
+        "full/Annotateit_ParkingLot_Car_Detection.zip.part05"
+      ]
+    },
+    {
+      "id": "hongdae-instance-segmentation",
+      "file": "hongdae-instance-segmentation-2026-12-03.zip",
+      "size": 130004958,
+      "sha256": "64fe158093c1484f9f7303cd85826668378141a9f9bfd59251d6fb4e72d3f361",
+      "files": [
+        "full/hongdae-instance-segmentation-2026-12-03.zip.part01",
+        "full/hongdae-instance-segmentation-2026-12-03.zip.part02",
+        "full/hongdae-instance-segmentation-2026-12-03.zip.part03"
+      ]
+    },
+    {
+      "id": "circular-sort-segmentation",
+      "file": "Annotateit_CircularSort_Segmentation.zip",
+      "size": 147902284,
+      "sha256": "1498d9b815bf3160bde8b413a0a11f436fc24a20b87891e932716630f240a698",
+      "files": [
+        "full/Annotateit_CircularSort_Segmentation.zip.part01",
+        "full/Annotateit_CircularSort_Segmentation.zip.part02",
+        "full/Annotateit_CircularSort_Segmentation.zip.part03"
+      ]
+    },
+    {
+      "id": "household-objects-classification",
+      "file": "Annotateit_HouseholdObjects_Classification.zip",
+      "size": 41519020,
+      "sha256": "27c75ad3d06a7a32821b24b4d3ebb7ba95e9052867096bff04b63755fd90a9ab",
+      "files": [
+        "full/Annotateit_HouseholdObjects_Classification.zip"
+      ]
+    },
+    {
+      "id": "kid-keypoint-detection",
+      "file": "Annotateit_Kid_KeyPoint_Detection.zip",
+      "size": 43502847,
+      "sha256": "c7817293b4ba978eaff2b9fc08074dfe2260c006d84a27e20cd01a7929703f51",
+      "files": [
+        "full/Annotateit_Kid_KeyPoint_Detection.zip"
+      ]
+    },
+    {
+      "id": "traffic-jam-detection",
+      "file": "Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip",
+      "size": 238662991,
+      "sha256": "377c09e7cb4b787d209f09a860bce918e2485ce4770e3418e8946cd72209617e",
+      "files": [
+        "full/Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip.part01",
+        "full/Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip.part02",
+        "full/Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip.part03",
+        "full/Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip.part04",
+        "full/Annotateit_Traffic-Jam-Car-Detection_detection_2026-08-21.zip.part05"
+      ]
+    },
+    {
+      "id": "wildlife-survey-detection",
+      "file": "annotateit_project_wildlife-survey_detection_2026-08-22.zip",
+      "size": 64779033,
+      "sha256": "3ff4e845bb1ee001d8136802a44fc1d92fc1c15db3342bdb6c445d41a0ba1b8b",
+      "files": [
+        "full/annotateit_project_wildlife-survey_detection_2026-08-22.zip"
+      ]
+    },
+    {
+      "id": "dinosaur-hunting-instance-segmentation",
+      "file": "annotateit_project_dinosaur-hunting_instance-segmentation_2026-08-22.zip",
+      "size": 24440585,
+      "sha256": "1ea167afc03940b25e4b811af70003644652d7d8d2a81f5efb335326f0ba8d57",
+      "files": [
+        "full/annotateit_project_dinosaur-hunting_instance-segmentation_2026-08-22.zip"
+      ]
+    },
+    {
+      "id": "sheeps-in-forest-instance-segmentation",
+      "file": "annotateit_project_sheeps-in-forest_instance-segmentation_2026-09-11.zip",
+      "size": 78992443,
+      "sha256": "b7592b851d73827ec7ad030acbc3e76d4b9a913aa3bde615bc57f71f33b6c394",
+      "files": [
+        "full/annotateit_project_sheeps-in-forest_instance-segmentation_2026-09-11.zip"
+      ]
+    },
+    {
+      "id": "3d-scans-point-cloud-segmentation",
+      "file": "3d-scans.zip",
+      "size": 97146076,
+      "sha256": "4e57df8ec613190b43df5af3eded9fefb9a89c839ab9322ae957385fe7defaec",
+      "files": [
+        "full/3d-scans.zip"
+      ]
+    }
+  ],
+  "mobile": [
+    {
+      "file": "circular-sort.zip",
+      "size": 25822446,
+      "sha256": "c0514c1a05a31d2be7a873a127afc5bc86ffa6a2d15de59c82cacc43ec554c23",
+      "images": 120,
+      "labels": 4,
+      "files": [
+        "mobile-v1/circular-sort.zip"
+      ]
+    },
+    {
+      "file": "coastal-scene.zip",
+      "size": 65106066,
+      "sha256": "f8dd88a59a5ebff0c8d9d213288c256a3a55eb4cd7a48e3a3cb99f6ac576c834",
+      "images": 32,
+      "labels": 0,
+      "files": [
+        "mobile-v1/coastal-scene.zip"
+      ]
+    },
+    {
+      "file": "hongdae.zip",
+      "size": 49692876,
+      "sha256": "8fbfbae5b2b828f49be9dfda8eaed8776c02b8b1e1dd9e510d12de09dd85af53",
+      "images": 30,
+      "labels": 6,
+      "files": [
+        "mobile-v1/hongdae.zip"
+      ]
+    },
+    {
+      "file": "household-objects.zip",
+      "size": 35983447,
+      "sha256": "ba2b641029890bd85149b8b1e74d4507f6cc37bb4f7c1e36c7201c544ef606d2",
+      "images": 101,
+      "labels": 6,
+      "files": [
+        "mobile-v1/household-objects.zip"
+      ]
+    },
+    {
+      "file": "kid-keypoint.zip",
+      "size": 40862586,
+      "sha256": "4339568a1af65fe04dfdf42814f59ba0d1967b105eae95c0f116f1d942a5584a",
+      "images": 116,
+      "labels": 17,
+      "files": [
+        "mobile-v1/kid-keypoint.zip"
+      ]
+    },
+    {
+      "file": "parking-lot-car-detection.zip",
+      "size": 37018651,
+      "sha256": "d01f7afc89390272a6487b355dadeda3898c21756e9e67a4a6bc62d8e28d77c2",
+      "images": 120,
+      "labels": 2,
+      "files": [
+        "mobile-v1/parking-lot-car-detection.zip"
+      ]
+    },
+    {
+      "file": "wildlife-survey.zip",
+      "size": 10236399,
+      "sha256": "ea311b7bfdf15e7536b6acc7f4e68e48f422af1c79a6534a30678ac34344453f",
+      "images": 30,
+      "labels": 7,
+      "files": [
+        "mobile-v1/wildlife-survey.zip"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # AnnotateIt demo datasets
 
+[Download the ready-made AnnotateIt demo projects](projects/README.md), including the image-only Android and iOS editions.
+
 [Download the labeled Examples datasets](examples/README.md) for detection, segmentation, classification and keypoint projects. Each ZIP lists its source and license.
 
 ## Coastal Scene: 100 images for annotation practice
