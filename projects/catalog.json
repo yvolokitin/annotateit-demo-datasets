@@ -114,6 +114,15 @@
       "files": [
         "full/3d-scans.zip"
       ]
+    },
+    {
+      "id": "public-camera-to-local-detector",
+      "file": "public-camera-to-local-detector.zip",
+      "size": 14308884,
+      "sha256": "d867862d79b2034aeeeb5e93d2b3808bf49af11f62fa91da9e66318438bce607",
+      "files": [
+        "full/public-camera-to-local-detector.zip"
+      ]
     }
   ],
   "mobile": [
@@ -185,6 +194,17 @@
       "labels": 7,
       "files": [
         "mobile-v1/wildlife-survey.zip"
+      ]
+    },
+    {
+      "file": "public-camera-to-local-detector.zip",
+      "size": 14308884,
+      "sha256": "d867862d79b2034aeeeb5e93d2b3808bf49af11f62fa91da9e66318438bce607",
+      "images": 20,
+      "videos": 2,
+      "labels": 1,
+      "files": [
+        "full/public-camera-to-local-detector.zip"
       ]
     }
   ]
