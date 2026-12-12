@@ -4,6 +4,8 @@
 
 [Download the labeled Examples datasets](examples/README.md) for detection, segmentation, classification and keypoint projects. Each ZIP lists its source and license.
 
+[Download the five industrial visual inspection datasets](industrial/README.md) for bottles, printed circuit boards, wood, packet trays and ceramic tiles.
+
 ## Coastal Scene: 100 images for annotation practice
 
 100 image entries from one coastal recording, each 1820 x 1136 pixels.

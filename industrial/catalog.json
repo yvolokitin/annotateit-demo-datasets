@@ -1,0 +1,275 @@
+{
+  "release": "industrial-inspection-v1",
+  "datasets": {
+    "commercial-bottles": [
+      {
+        "filename": "commercial-bottles-images.zip",
+        "parts": [
+          {
+            "name": "commercial-bottles-images.zip.part-001",
+            "bytes": 1073741824,
+            "sha256": "a400138952e817ba2f1319529491de205f095c162ea93c0ff3547ec65473865b"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-002",
+            "bytes": 1073741824,
+            "sha256": "02badc949e2647c69e4fd36b5e3628ff03f432a1acc3d2090bf309cba5d94485"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-003",
+            "bytes": 1073741824,
+            "sha256": "80cf090ba62832ec5df8d6bd9145ea5b832b56e59efd19d8be83a3c7ef636bb2"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-004",
+            "bytes": 1073741824,
+            "sha256": "9bb1754b16cf80e513328414ecf9cbf4eb8a8b884a0f8498b339ffec087b6c6d"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-005",
+            "bytes": 1073741824,
+            "sha256": "28724d4b1ab98687b978b8e68261d47c84d093ae580fa6542e81eb2a3dc0d7d3"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-006",
+            "bytes": 1073741824,
+            "sha256": "3ed7cd26d5311b0ba47fc3000c763e7086e87969dab78938bb3ce7267b9ef07f"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-007",
+            "bytes": 1073741824,
+            "sha256": "042e6a37360ac960b2eb529fda6562d0b887236ecec5311de01631b581757eaf"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-008",
+            "bytes": 1073741824,
+            "sha256": "c1d6e680f8234b8865bc438d6428b742331c7792a02444727457466c7b6638a8"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-009",
+            "bytes": 1073741824,
+            "sha256": "368d3705e860647bd6b63277fd9048b4805d37ab08715ed27c18e6e6869d0bde"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-010",
+            "bytes": 1073741824,
+            "sha256": "a78cbdefd52c58eea8a223c82adff4566d8f2907b2685ae87719a99a99772f4f"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-011",
+            "bytes": 1073741824,
+            "sha256": "59b0b83c9eda315d37e416a6d15ba5abfa90175dcf9b863ef02c8bae829ac240"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-012",
+            "bytes": 1073741824,
+            "sha256": "a09847f50012ffc5f585ece0e49cecd395d420c2e3083778e629587fa3ce7baf"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-013",
+            "bytes": 1073741824,
+            "sha256": "3a20ba9c0861d1690d9519e7cf4b1fc8a06a30c7dc1ed842b4c6bfb2022c1740"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-014",
+            "bytes": 1073741824,
+            "sha256": "e27be41076e17a5600c5a9da50119fee6126503a172efddfe8a66b4818c17d85"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-015",
+            "bytes": 1073741824,
+            "sha256": "bcee3f9a10ee70e44a2cf11318f8680a64d7e8d23454cf9e38bebc906deaa693"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-016",
+            "bytes": 1073741824,
+            "sha256": "619c2d810044afa3aec113966234c61fc9a2e686f6e518d95ccd38bccd72dde4"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-017",
+            "bytes": 1073741824,
+            "sha256": "afcab161d3687294ab00c65ea100faf7146ce71540a40b4025c3fce76d92c1f5"
+          },
+          {
+            "name": "commercial-bottles-images.zip.part-018",
+            "bytes": 196883902,
+            "sha256": "271c98cd9b412c57c8d77fb6b8f0779cb6f41adc1fd0c6aeca43505aab559b3f"
+          }
+        ],
+        "checksum_algorithm": "md5",
+        "checksum": "41b780b4e6d42e2138fd708f1718967a"
+      },
+      {
+        "filename": "commercial-bottles-annotations.json",
+        "parts": [
+          {
+            "name": "commercial-bottles-annotations.json",
+            "bytes": 2015405,
+            "sha256": "2b297bfb333dfce6c65a44d3002e8e640c9d8d4eed3bbc1ca39d8cfd7248783f"
+          }
+        ],
+        "checksum_algorithm": "md5",
+        "checksum": "5891611a656076a8e866682434749259"
+      },
+      {
+        "filename": "commercial-bottles-companion.zip",
+        "parts": [
+          {
+            "name": "commercial-bottles-companion.zip",
+            "bytes": 1125197,
+            "sha256": "c13dd97c05c2aa1b3e9257a85f1455bc598bf4bdadcafefc3debd62a6a465494"
+          }
+        ],
+        "checksum_algorithm": "md5",
+        "checksum": "99f119daf6b8280a5ea3db11e38ed38a"
+      }
+    ],
+    "visa-pcb4": [
+      {
+        "filename": "visa-pcb4.zip",
+        "parts": [
+          {
+            "name": "visa-pcb4.zip",
+            "bytes": 235574562,
+            "sha256": "47af5228da9daa158ff3dad404c2db8997315b4704c3926d708bb446233d4268"
+          }
+        ]
+      }
+    ],
+    "vnwoodknot": [
+      {
+        "filename": "vnwoodknot.zip",
+        "parts": [
+          {
+            "name": "vnwoodknot.zip",
+            "bytes": 443877838,
+            "sha256": "ae0b6a29c45aa0cc827b93f4b3ebf111d2a8d6160fd5199c09eee9dee3b4e91a"
+          }
+        ],
+        "checksum_algorithm": "sha256",
+        "checksum": "ae0b6a29c45aa0cc827b93f4b3ebf111d2a8d6160fd5199c09eee9dee3b4e91a"
+      }
+    ],
+    "robustad-piledbags": [
+      {
+        "filename": "robustad-piledbags-test0-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test0-01.zip",
+            "bytes": 1107613588,
+            "sha256": "10317254edc9a7148eedb3a589a3227214ba1eb386476400b5ffffcca36c6c68"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test1-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test1-01.zip",
+            "bytes": 1263372204,
+            "sha256": "1b76ce591f5e83c44def39e3df756a6d2d2bab21e4601068aa0ba1816ae4a801"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test2-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test2-01.zip",
+            "bytes": 1567640115,
+            "sha256": "a30ae7e40dce9762608d493aa26715c146fe6333b19864d2671f08efe3c47c91"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test2-02.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test2-02.zip",
+            "bytes": 702018706,
+            "sha256": "fb211a9bc402cea12b635b9c7fd379ef6c8a4c943e302283f457b0e1c0605dc2"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test3-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test3-01.zip",
+            "bytes": 959413961,
+            "sha256": "bfdb5f559666a90600e00abc091356bcd67a50fec7eb06d9986b9562090bf3a1"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test4-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test4-01.zip",
+            "bytes": 905843358,
+            "sha256": "53d757225f7cff828a0ba90a3d72dd8ffd7da6a0e62941e3dcf5467c8a32c6e9"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-test5-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-test5-01.zip",
+            "bytes": 1481672674,
+            "sha256": "1876cd2c943f0a9f7bfc69e6b4d333cd8ccf7d653ba67acdd5fa12f2f14eb047"
+          }
+        ]
+      },
+      {
+        "filename": "robustad-piledbags-train-01.zip",
+        "parts": [
+          {
+            "name": "robustad-piledbags-train-01.zip",
+            "bytes": 1423824072,
+            "sha256": "45845b909509d87481906bed9e1c49aba8e0870c64420b50ccbf3a830940ac95"
+          }
+        ]
+      }
+    ],
+    "ceramics-defects-detection": [
+      {
+        "filename": "ceramics-defects-detection.zip",
+        "parts": [
+          {
+            "name": "ceramics-defects-detection.zip.part-001",
+            "bytes": 1073741824,
+            "sha256": "ca18e6a65f5f7171b9ee432270215f305cf73e2787dae248f798dd6cb5246d56"
+          },
+          {
+            "name": "ceramics-defects-detection.zip.part-002",
+            "bytes": 1073741824,
+            "sha256": "6c072efbd8d689691cd6ba4fca9b474677733db27307bf879b00f900f103253a"
+          },
+          {
+            "name": "ceramics-defects-detection.zip.part-003",
+            "bytes": 1073741824,
+            "sha256": "5d4b38d70dd26b04cf4dd3f95302bd0daad7df319336110d0970fc39432adf60"
+          },
+          {
+            "name": "ceramics-defects-detection.zip.part-004",
+            "bytes": 1073741824,
+            "sha256": "f480504f90cd69ef7968587623c735a02508de2d05446863ba1cb919c9646009"
+          },
+          {
+            "name": "ceramics-defects-detection.zip.part-005",
+            "bytes": 1073741824,
+            "sha256": "3d8400055f57ebcc2c2d5efee3546f391a655ede5e34bb1ab3d2f21f08bd4167"
+          },
+          {
+            "name": "ceramics-defects-detection.zip.part-006",
+            "bytes": 415196213,
+            "sha256": "eb1c74c41235ccb3b37ef4df147fc22fdb092a1af4f124ed9414090baca0009f"
+          }
+        ],
+        "checksum_algorithm": "sha256",
+        "checksum": "b6ee9b1d9c42e23330478017d125aab1a25b26548e407bb1bbbab96113571f17"
+      }
+    ]
+  }
+}
